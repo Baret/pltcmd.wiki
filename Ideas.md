@@ -42,6 +42,7 @@ What units might be in the game? Do they have special abilities?
 - Default infantry/soldier
 - Scouts [reveal map]
 - Sniper team
+- MG team (supresses an area)
 - Mortar team [fire mission]
 
 ## Unarmored
