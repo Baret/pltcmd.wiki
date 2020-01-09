@@ -44,15 +44,18 @@ What units might be in the game? Do they have special abilities?
 - Sniper team
 - MG team (supresses an area)
 - Mortar team [fire mission]
+- Medic
 
 ## Unarmored
 
 - Truck [transport]
 - Radio Jeep [carries radio item]
+- Ambulance
 
 ## Lightly armored
 
 - APC [transport]
+- IPC [fire support]
 - Artillery [fire mission]
 
 ## Heavily armored
