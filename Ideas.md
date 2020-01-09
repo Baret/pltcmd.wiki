@@ -5,12 +5,33 @@ All possible features and content that might or might not be implemented in the 
 
 Ideas for features and game mechanics that might be interesting.
 
+## Possible features
+
+### Stats for elements
+
+The current stats change based on outer conditions (terrain, taking fire, moving fast for long time etc.). They affect how the element behaves. Possible stats:
+- Unit count: total, wounded, KIA -> "ready for battle" can be calculated
+- Movement speed: Depends on the slowest (unmounted) unit. For example: A mechanized infantry platoon has infantry movement speed when not mounted, but has APC speed, when it has enough APCs to load up all soldiers
+- Ammo
+- Morale
+- Vision and visibility
+
+### Fog of war
+
+You need to send scouting units into new sectors to reveal it. Or you send a normal unit and ask it to reveal parts of it (those it can currently see, transmitting it via radio).
+What would make this system more interesting is, that there might be aerial and ground scouting units. And later on enemies might have AA-weapons deployed in unscouted sectors, so there is a risk to lose the aerial units. But it would be much faster to gather intel.
+
 ## Radio commands
 
 #### Move to Coordinate (slow/normal/fast)
+#### Halt!
+#### Go firm (stop and take defensive position -> defense bonus, but moving again takes some time)
+#### mount/disembark and load/unload
 #### Rules of engagement (fire at will, hold fire)
 #### Retreat
-#### report map (scout, maybe use non-scout unit to reveal)
+#### Report map (scout, maybe use non-scout unit to reveal bits of a sector)
+#### Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
+#### 
 
 # Units
 
