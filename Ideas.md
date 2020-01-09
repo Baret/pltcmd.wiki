@@ -21,6 +21,10 @@ The current stats change based on outer conditions (terrain, taking fire, moving
 You need to send scouting units into new sectors to reveal it. Or you send a normal unit and ask it to reveal parts of it (those it can currently see, transmitting it via radio).
 What would make this system more interesting is, that there might be aerial and ground scouting units. And later on enemies might have AA-weapons deployed in unscouted sectors, so there is a risk to lose the aerial units. But it would be much faster to gather intel.
 
+### Enemy receives radio calls
+
+If the enemy is able to also receive radio calls the commander must take this into account for his commands. The enemy might be able to intercept messages or to locate senders. Some countermeasures must be taken, for example the frequency can be changed (what must be announced through the radio) to prevent interception or the proword "DO NOT ANSWER" can be used to prevent localization.
+
 ## Radio commands
 
 #### Move to Coordinate (slow/normal/fast)
