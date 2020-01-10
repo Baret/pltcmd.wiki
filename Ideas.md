@@ -77,7 +77,7 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 
 # Units
 
-What units might be in the game? Do they have special abilities? Some units might just be (items)[#Other equipment], so write down those things at items.
+What units might be in the game? Do they have special abilities? Some units might just be [items](#Items), so write down those things at items.
 
 ## Infantry
 
