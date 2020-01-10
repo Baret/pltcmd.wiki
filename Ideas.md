@@ -1,4 +1,4 @@
-Create subpages for idea collections here. You are welcome to expand existing lists.
+Create headlines for idea collections here. You are welcome to expand existing lists.
 All possible features and content that might or might not be implemented in the future should be written down here.
 
 # Gameplay
@@ -21,9 +21,48 @@ The current stats change based on outer conditions (terrain, taking fire, moving
 You need to send scouting units into new sectors to reveal it. Or you send a normal unit and ask it to reveal parts of it (those it can currently see, transmitting it via radio).
 What would make this system more interesting is, that there might be aerial and ground scouting units. And later on enemies might have AA-weapons deployed in unscouted sectors, so there is a risk to lose the aerial units. But it would be much faster to gather intel.
 
+### Main base and that stuff
+
+The player starts out with a main base where some starting units are stationed. From there he sends out his units to defeat the enemy and conquer the world. That is kind of the basic idea of the game and rather certain. But in this part I want to gather ideas of how to improve general gameplay and what the player can do next to sending radio commands.
+
+#### Element management
+
+In the base you can have your elements "stationed" and "ready" (to receive radio commands and move out).
+
+Ready elements might have some penalty for waiting, like decreasing morale, and might not be able to fill up missing soldiers (they can only leave their wounded and move out again for example). And it needs some time to get an element transitioned from stationed state to ready state (some platooncommander needs to gather his soldiers).
+
+Stationed elements may be reorganized, merged, equipped with items and so forth. For example you might buy new squads and put them together to form a platoon. Or have two reduced platoons (2 squads each) and merge them together to form a new platoon with 4 squads.
+
+#### Resources
+
+To have the chance to improve you army and make it bigger there should be some kind of resource. "Supply points" for example. There is a basic income, like a safe airdrop of supplies every week that the enemy never succeeds to intercept. But maybe, when playing it hard, it might actually be a unit flying over the map and in the late game it might cross enemy territory and be shot down by AA...
+
+And then there is a different way of getting supplies. They are scattered throughout the map and you need to find them and transport them back to your base. They might be protected by enemy units so you need to fight over them. And "normal" units have low transportation capabilities so you need to get your logistics platoon in to move the cargo.
+
 ### Enemy receives radio calls
 
 If the enemy is able to also receive radio calls the commander must take this into account for his commands. The enemy might be able to intercept messages or to locate senders. Some countermeasures must be taken, for example the frequency can be changed (what must be announced through the radio) to prevent interception or the proword "DO NOT ANSWER" can be used to prevent localization.
+
+### Items
+
+There might be items that can be equipped by units/elements. For example you could attach an HMG to a normal infantry platoon to give them more punch (But that might also be a special type of squad (HMG team)). Of course there needs to be personnel to carry and employ those items.
+More important are radios to increase radio range. There might be...
+
+#### Radios
+
+- Differend handheld radios
+- Manpack radios
+  - Either [mobile](https://upload.wikimedia.org/wikipedia/commons/6/62/KY38Manpack.jpg) or [deployable](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Defense.gov_News_Photo_100707-A-7584M-002_-_U.S._Army_Pfc._Tahir_Abdelmawla_tests_radio_communications_during_an_air_assault_operation_in_Bak_Afghanistan_on_July_7_2010._Abdelmawla_is_a.jpg/800px-thumbnail.jpg) (unit needs to stop to increase range?)
+- Vehicle mounted radios
+- stationary radios used in the main base and FOBs
+- Radio poles, which are rather buildings/deployables than items
+
+#### Other equipment
+
+This stuff might also be implemented as special [units](#Units), so let's gather ideas for items and later we can see if it will be _equipment_ or _units_
+- HMG
+- Mortar
+- AA Manpad
 
 ## Radio commands
 
@@ -35,20 +74,19 @@ If the enemy is able to also receive radio calls the commander must take this in
 #### Retreat
 #### Report map (scout, maybe use non-scout unit to reveal bits of a sector)
 #### Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
-#### 
 
 # Units
 
-What units might be in the game? Do they have special abilities?
+What units might be in the game? Do they have special abilities? Some units might just be (items)[#Other equipment], so write down those things at items.
 
 ## Infantry
 
 - Default infantry/soldier
 - Scouts [reveal map]
 - Sniper team
-- MG team (supresses an area)
-- Mortar team [fire mission]
-- Medic
+- MG team (supresses an area) (item?)
+- Mortar team [fire mission] (item?)
+- Medic (might be part of a default infantry squad)
 
 ## Unarmored
 
@@ -59,8 +97,9 @@ What units might be in the game? Do they have special abilities?
 ## Lightly armored
 
 - APC [transport]
-- IPC [fire support]
+- IFV [fire support]
 - Artillery [fire mission]
+- AA-Tank/Truck
 
 ## Heavily armored
 
