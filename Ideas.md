@@ -71,6 +71,7 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 #### Go firm (stop and take defensive position -> defense bonus, but moving again takes some time)
 #### mount/disembark and load/unload
 #### Rules of engagement (fire at will, hold fire)
+#### Search and destroy: Go to a position/area, find enemies and eleminate them (useful to support an already fighting element), automatically sets RoE to fire at will
 #### Retreat
 #### Report map (scout, maybe use non-scout unit to reveal bits of a sector)
 #### Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
