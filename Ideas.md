@@ -74,6 +74,7 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 #### Retreat
 #### Report map (scout, maybe use non-scout unit to reveal bits of a sector)
 #### Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
+#### Report ETA (especially useful for transport units, maybe only those can calculate their ETA)
 
 # Units
 
