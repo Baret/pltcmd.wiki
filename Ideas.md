@@ -39,6 +39,12 @@ To have the chance to improve you army and make it bigger there should be some k
 
 And then there is a different way of getting supplies. They are scattered throughout the map and you need to find them and transport them back to your base. They might be protected by enemy units so you need to fight over them. And "normal" units have low transportation capabilities so you need to get your logistics platoon in to move the cargo.
 
+### Logistics
+
+As you need to gather supply points there is also the need to transport those to the location they are needed. For example you can only buy units in the main base with the supply points stored there. And building FOBs or other stuff in the field requires supply points to be transported there.
+
+Logistics elements can be composed of land and air units and have much larger supply transport capabilities than normal elements. But of course they are really weak when it comes to fighting so they need to move in safe territory.
+
 ### Enemy receives radio calls
 
 If the enemy is able to also receive radio calls the commander must take this into account for his commands. The enemy might be able to intercept messages or to locate senders. Some countermeasures must be taken, for example the frequency can be changed (what must be announced through the radio) to prevent interception or the proword "DO NOT ANSWER" can be used to prevent localization.
@@ -66,16 +72,24 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 
 ## Radio commands
 
-#### Move to Coordinate (slow/normal/fast)
-#### Halt!
-#### Go firm (stop and take defensive position -> defense bonus, but moving again takes some time)
-#### mount/disembark and load/unload
-#### Rules of engagement (fire at will, hold fire)
-#### Search and destroy: Go to a position/area, find enemies and eleminate them (useful to support an already fighting element), automatically sets RoE to fire at will
-#### Retreat
-#### Report map (scout, maybe use non-scout unit to reveal bits of a sector)
-#### Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
-#### Report ETA (especially useful for transport units, maybe only those can calculate their ETA)
+### Simple orders
+- Move to Coordinate (slow/normal/fast)
+- Halt!
+- Go firm (stop and take defensive position -> defense bonus, but getting ready to move again takes some time)
+- Retreat/disengage
+- mount/disembark and load/unload
+- Rules of engagement (fire at will, hold fire)
+- Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
+### Complex orders
+- Search and destroy: Go to a position/area, find enemies and eleminate them (useful to support an already fighting element), automatically sets RoE to fire at will
+- Patrol an area
+- Command chains: Sets a "commander's intent". For example "move into sector x/y, search and destroy enemies, gather supplies, move back"
+### Reports
+- Position
+- SITREP: A report about the current stats the element leader can gather like men count (including wounded/KIA), ammo, current order/state, ...
+- Contacts
+- Report map (scout, maybe use non-scout unit to reveal bits of a sector (which could include errors))
+- Report ETA (especially useful for transport units, maybe only those can calculate their ETA)
 
 # Units
 
@@ -112,3 +126,14 @@ What units might be in the game? Do they have special abilities? Some units migh
 - Transport helicopter [transport]
 - Scout plane/helicopter [reveal map]
 - Attack helicopter [CAS/Airstrike]
+- UAVs (late game, expensive) [reveal map, CAS]
+
+## Buildings/Deployables
+
+Logistics elements can load up supply points to construct structures, for example:
+
+- Supply/ammo drops: Logistics elements drop a pack of ammunition in the field that other units can pick up
+- FOBs: Work basically like the main base, units can be stationed, resupplied and have a defensive bonus when deployed
+  - These bases might be extensible: You might add modules later like a helipad, a vehicle repair station, defensive weapons systems etc.
+- Radio antennas: Pick up radio signals and broadcast them. That way you can build a net of antennas to increase your radio range. Of course these must be placed on tactically good positions (hill tops for example) but must also be defended.
+- Mortar/artillery position: an emplaced mortar battery with more protection
