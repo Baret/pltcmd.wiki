@@ -1,6 +1,10 @@
 Create headlines for idea collections here. You are welcome to expand existing lists.
 All possible features and content that might or might not be implemented in the future should be written down here.
 
+# Multiplayer
+
+It would be great to build the game in a way that multiplayer might be added later!
+
 # Gameplay
 
 Ideas for features and game mechanics that might be interesting.
@@ -45,7 +49,24 @@ As you need to gather supply points there is also the need to transport those to
 
 Logistics elements can be composed of land and air units and have much larger supply transport capabilities than normal elements. But of course they are really weak when it comes to fighting so they need to move in safe territory.
 
-### Enemy receives radio calls
+### Factions
+
+The player needs to "conquer the world" so there need to be enemies. But how do they look? In the first step there might just be single random elements spawning here and there but more complexity would be good. The player controls an "army". It has a main base and spreads over the map from there. Of course there should be an enemy army controlled by AI (or with multiplayer: by another player). But there might also be "unorganized" factions, like rebels. They are just single (or few) elements wandering around the map or protecting single points of interest (cities, supply caches...).
+
+In the final game there should be at least those factions:
+- The player's army
+- One or more enemy armies
+- Unorganized:
+  - Rebels (enemy to everyone)
+  - Civilians (neutral, do not attack -> penalty for civilian casualties?)
+
+Those factions might be visible on a **world map**.
+
+### World map
+
+A map showing all sectors and their prevailing faction. It should tell the player where the own army has a foothold and where enemy contacts are to be expected. It might also feature different layers/display modes: Either you want to know what factions are active in the sectors or you want to see the terrain/biome in that sector.
+
+### Enemy intercepts radio calls
 
 If the enemy is able to also receive radio calls the commander must take this into account for his commands. The enemy might be able to intercept messages or to locate senders. Some countermeasures must be taken, for example the frequency can be changed (what must be announced through the radio) to prevent interception or the proword "DO NOT ANSWER" can be used to prevent localization.
 
