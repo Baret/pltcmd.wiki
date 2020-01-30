@@ -158,3 +158,7 @@ Logistics elements can load up supply points to construct structures, for exampl
   - These bases might be extensible: You might add modules later like a helipad, a vehicle repair station, defensive weapons systems etc.
 - Radio antennas: Pick up radio signals and broadcast them. That way you can build a net of antennas to increase your radio range. Of course these must be placed on tactically good positions (hill tops for example) but must also be defended.
 - Mortar/artillery position: an emplaced mortar battery with more protection
+
+## Player rank
+
+The player could have a rank depending on the size of the army he controls. He start out as seargent or lieutenant being a platoon commander and as his forces grow promotions are automatically shown.
