@@ -112,6 +112,10 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 - Report map (scout, maybe use non-scout unit to reveal bits of a sector (which could include errors))
 - Report ETA (especially useful for transport units, maybe only those can calculate their ETA)
 
+### Delayed commands
+- Order a unit to do something at a defined timestamp. For example "Report status at 0800!"
+- This could also be handy to coordinate attacks with multiple units
+
 # Units
 
 What units might be in the game? Do they have special abilities? Some units might just be [items](#Items), so write down those things at items.
