@@ -111,6 +111,7 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 - Contacts
 - Report map (scout, maybe use non-scout unit to reveal bits of a sector (which could include errors))
 - Report ETA (especially useful for transport units, maybe only those can calculate their ETA)
+  - Maybe PROGREP (progress report)? Reports the progress of the current order, if applicable. When moving, it gives and ETA, when fighting, it reports the status of the encounter etc.
 
 ### Delayed commands
 - Order a unit to do something at a defined timestamp. For example "Report status at 0800!"
