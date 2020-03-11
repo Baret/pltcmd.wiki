@@ -90,6 +90,14 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 - HMG
 - Mortar
 - AA Manpad
+- Mines/Minefields
+
+### Other long term features
+
+Stuff that may be built in when the game is complete but we still want to squeeze it in ;)
+
+- Weather: A dynamic component to interfere with radio signals
+- Wildlife: Might trigger false contact reports or even attack stationary elements
 
 ## Radio commands
 
@@ -98,12 +106,13 @@ This stuff might also be implemented as special [units](#Units), so let's gather
 - Halt!
 - Go firm (stop and take defensive position -> defense bonus, but getting ready to move again takes some time)
 - Retreat/disengage
+- RTB! (return to base)
 - mount/disembark and load/unload
 - Rules of engagement (fire at will, hold fire)
 - Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
 ### Complex orders
 - Search and destroy: Go to a position/area, find enemies and eleminate them (useful to support an already fighting element), automatically sets RoE to fire at will
-- Patrol an area
+- Patrol an area or a sector
 - Command chains: Sets a "commander's intent". For example "move into sector x/y, search and destroy enemies, gather supplies, move back"
 ### Reports
 - Position
@@ -161,6 +170,7 @@ Logistics elements can load up supply points to construct structures, for exampl
 - Supply/ammo drops: Logistics elements drop a pack of ammunition in the field that other units can pick up
 - FOBs: Work basically like the main base, units can be stationed, resupplied and have a defensive bonus when deployed
   - These bases might be extensible: You might add modules later like a helipad, a vehicle repair station, defensive weapons systems etc.
+  - They could also be autonomous. The player allows them to control a set of elements and they secure their sector by themselves (sending out patrols for example).
 - Radio antennas: Pick up radio signals and broadcast them. That way you can build a net of antennas to increase your radio range. Of course these must be placed on tactically good positions (hill tops for example) but must also be defended.
 - Mortar/artillery position: an emplaced mortar battery with more protection
 
