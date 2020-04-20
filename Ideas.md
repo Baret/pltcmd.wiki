@@ -118,6 +118,7 @@ Stuff that may be built in when the game is complete but we still want to squeez
 - mount/disembark and load/unload
 - Rules of engagement (fire at will, hold fire)
 - Fly low/high (low = terreinHeight+1, hight = max terrainHeight)
+- Relay radio call: If you can not reach a unit directly, another one might be in a poistion to reach both, main base and the unit in question so you can ask it to relay a call. When you do not yet have radio antennas up in an area you might need to position (logistics?) units in good positions to relay your commands.
 ### Complex orders
 - Search and destroy: Go to a position/area, find enemies and eleminate them (useful to support an already fighting element), automatically sets RoE to fire at will
 - Patrol an area or a sector
