@@ -62,17 +62,17 @@ In the final game there should be at least those factions:
 
 Those factions might be visible on a **world map**.
 
+### World map
+
+A map showing all sectors and their prevailing faction. It should tell the player where the own army has a foothold and where enemy contacts are to be expected. It might also feature different layers/display modes: Either you want to know what factions are active in the sectors or you want to see the terrain/biome in that sector.
+
 ### Random events (later even: "quests"/missions)
 
 Units might encounter random events that hinder them or buff them. A soldier might get wounded (breaking a leg or something) or in a motorized element an engine could fail. They might also find something that helps them.
 Basically there might be 3 different kinds of events:
 - From high command (aka. missions)
-- Somethng happens to indivitual elements
+- Somethng happens to individual elements
 - Something happens in the environment
-
-### World map
-
-A map showing all sectors and their prevailing faction. It should tell the player where the own army has a foothold and where enemy contacts are to be expected. It might also feature different layers/display modes: Either you want to know what factions are active in the sectors or you want to see the terrain/biome in that sector.
 
 ### Enemy intercepts radio calls
 
