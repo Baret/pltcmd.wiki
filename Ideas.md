@@ -22,9 +22,11 @@ The current stats change based on outer conditions (terrain, taking fire, moving
 
 ### Knowledge
 
-Elements collect and report informations. The HQ collects all information and builds up the knowledge of a faction. Units moving out from HQ take the current knowledge with them. So when they are out in the field on their own, they must not only rely on their commander but can act independently based on their knowledge of their surroundings.
+Elements collect and report information. The HQ collects all information and builds up the knowledge of a faction. Units moving out from HQ take the current knowledge with them. So when they are out in the field on their own, they must not only rely on their commander but can act independently based on their knowledge of their surroundings.
 
-The knowledge contains mainly the position of other troops. Beside that details like what type of unit and how strong they are (the stats of element) may be helpful.
+The knowledge contains mainly the position of other troops. Besides that details like what type of unit and how strong they are (the stats of element) may be helpful.
+
+Every knowledge entry has an age or rather the tick/time it was updated. This makes knowledge less valuable the older it gets and may be discarded after some time.
 
 ### Fog of war
 
