@@ -20,6 +20,12 @@ The current stats change based on outer conditions (terrain, taking fire, moving
 - Morale
 - Vision and visibility
 
+### Knowledge
+
+Elements collect and report informations. The HQ collects all information and builds up the knowledge of a faction. Units moving out from HQ take the current knowledge with them. So when they are out in the field on their own, they must not only rely on their commander but can act independently based on their knowledge of their surroundings.
+
+The knowledge contains mainly the position of other troops. Beside that details like what type of unit and how strong they are (the stats of element) may be helpful.
+
 ### Fog of war
 
 You need to send scouting units into new sectors to reveal it. Or you send a normal unit and ask it to reveal parts of it (those it can currently see, transmitting it via radio).
