@@ -86,6 +86,27 @@ Basically there might be 3 different kinds of events:
 
 If the enemy is able to also receive radio calls the commander must take this into account for his commands. The enemy might be able to intercept messages or to locate senders. Some countermeasures must be taken, for example the frequency can be changed (what must be announced through the radio) to prevent interception or the proword "DO NOT ANSWER" can be used to prevent localization.
 
+### Operations
+
+The player controls all elements of her army. This makes sense as she is the commander of it but means that no element may do "something on its own" or directly order other elements. But there may be cases where that would be useful, for example:
+
+- Requesting a fire mission: An element would need to request a fire mission from HQ (the player) which has to order the mortar battery to execute that fire mission
+- Using a seperate transport element: When an element needs to get to a distant location it might just "walk" (get there by its own means) or, with a bit more AI involved, request a ride from HQ. The player would also need to order the transport element to pick them up, get them to the location and drop them.
+
+To give elements a bit more "intelligence" and autonomy it would be much easier when an element could just request a transport element to pick them up and get them somewhere on their own. Of course this might interfere with HQ's plans. Maybe the player needs that transport element and it is not available for "some platoon leader coming along".
+
+This means there could be a way of saying "this element is available for you, you may directly request its services". The frame containing elements could be an "operation". The player sets up an operation, adds elements and sends them out to complete a specific goal.
+
+An example:
+
+The player has two infantry platoons `Alpha` and `Bravo`, a helicopter transport platoon `Hydra` and a mortar squad `Bear`. She designates a lead element, let's say `Alpha`. This means that `Alpha` may directly command the other three elements (Maybe this isn't nessecary, maybe all elements in an operation can just "talk to each other"). The operation gets an own callsign, i.e. `Black Hammer` and is being deployed out of main base (maybe it also uses its own radio channel to not spam the command net).
+
+After that the player can order the operation to execute tasks and the contained elements do their best to fulfill them. This might be "destroy an enemy FOB located in that sector". The lead element `Alpha` uses "its assets" (`Bravo`, `Hydra` and `Bear`) to move into the sector, approach the FOB and destroy it (move `Alpha` and `Bravo` into a good position using `Hydra`, then bombarding the FOB, then closing in).
+
+Of course the player can always intervene and revoke any orders or micromanage the elements in a different way. Or just call everybody back like "`Black Hammer`, abort operation, RTB!".
+
+This is some mid or even end game stuff but is basically similar to the idea of dispatching elements to FOBs. It would require some "AI magic" but should absolutely be doable.
+
 ### Items
 
 There might be items that can be equipped by units/elements. For example you could attach an HMG to a normal infantry platoon to give them more punch (But that might also be a special type of squad (HMG team)). Of course there needs to be personnel to carry and employ those items.
